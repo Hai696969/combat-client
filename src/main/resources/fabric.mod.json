@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "bighitboxes",
+  "version": "${version}",
+  "name": "Combat Client",
+  "description": "Client-side combat modules (Hitboxes, Auto Totem, Triggerbot, Kill Aura) with an in-game GUI. Press Right Shift to open.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.bighitboxes.BigHitboxesClient"]
+  },
+  "mixins": ["bighitboxes.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
